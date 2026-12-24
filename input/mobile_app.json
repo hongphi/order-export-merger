@@ -1,0 +1,2843 @@
+{
+ "orders": [
+  {
+   "id": "APP-5053",
+   "placed": "2026-10-10",
+   "updated": "2026-10-11",
+   "customer": {
+    "name": "Olivia Rossi",
+    "email": "olivia.rossi9@example.com"
+   },
+   "item": {
+    "sku": "HK-2036",
+    "qty": 1,
+    "price_cents": 5599
+   },
+   "shipping_cents": 495,
+   "total_cents": 6094,
+   "status": "done"
+  },
+  {
+   "id": "APP-5122",
+   "placed": "2026-10-25",
+   "updated": "2026-10-26",
+   "customer": {
+    "name": "Omar Jensen",
+    "email": "omar.jensen78@example.com"
+   },
+   "item": {
+    "sku": "HK-2047",
+    "qty": 2,
+    "price_cents": 1650
+   },
+   "shipping_cents": 0,
+   "total_cents": 3300,
+   "status": "done"
+  },
+  {
+   "id": "APP-5050",
+   "placed": "2026-09-18",
+   "updated": "2026-09-19",
+   "customer": {
+    "name": "José Novak",
+    "email": "jose.novak6@example.com"
+   },
+   "item": {
+    "sku": "HK-2069",
+    "qty": 2,
+    "price_cents": 17650
+   },
+   "shipping_cents": 0,
+   "total_cents": 35300,
+   "status": "done"
+  },
+  {
+   "id": "APP-5153",
+   "placed": "2026-09-08",
+   "updated": "2026-09-09",
+   "customer": {
+    "name": "Noah Khan",
+    "email": "noah.khan12@example.com"
+   },
+   "item": {
+    "sku": "HK-2013",
+    "qty": 2,
+    "price_cents": 3995
+   },
+   "shipping_cents": 0,
+   "total_cents": 7990,
+   "status": "done"
+  },
+  {
+   "id": "APP-5059",
+   "placed": "2026-09-14",
+   "updated": "2026-09-15",
+   "customer": {
+    "name": "Anna Tanaka",
+    "email": "anna.tanaka15@example.com"
+   },
+   "item": {
+    "sku": "HK-2074",
+    "qty": 2,
+    "price_cents": 23850
+   },
+   "shipping_cents": 0,
+   "total_cents": 47700,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5038",
+   "placed": "2026-09-05",
+   "updated": "2026-09-06",
+   "customer": {
+    "name": "Björn Jensen",
+    "email": "bjorn.jensen91@example.com"
+   },
+   "item": {
+    "sku": "HK-2014",
+    "qty": 2,
+    "price_cents": 8600
+   },
+   "shipping_cents": 0,
+   "total_cents": 17200,
+   "status": "done"
+  },
+  {
+   "id": "APP-5019",
+   "placed": "2026-10-16",
+   "updated": "2026-10-17",
+   "customer": {
+    "name": "Priya Müller",
+    "email": "priya.muller72@example.com"
+   },
+   "item": {
+    "sku": "HK-2027",
+    "qty": 2,
+    "price_cents": 6495
+   },
+   "shipping_cents": 750,
+   "total_cents": 13740,
+   "status": "done"
+  },
+  {
+   "id": "APP-5001",
+   "placed": "2026-10-01",
+   "updated": "2026-10-02",
+   "customer": {
+    "name": "Zoë Novak",
+    "email": "zoe.novak54@example.com"
+   },
+   "item": {
+    "sku": "HK-2014",
+    "qty": 1,
+    "price_cents": 8600
+   },
+   "shipping_cents": 750,
+   "total_cents": 9350,
+   "status": "done"
+  },
+  {
+   "id": "APP-5034",
+   "placed": "2026-09-03",
+   "updated": "2026-09-04",
+   "customer": {
+    "name": "Björn Silva",
+    "email": "bjorn.silva87@example.com"
+   },
+   "item": {
+    "sku": "HK-2019",
+    "qty": 3,
+    "price_cents": 2295
+   },
+   "shipping_cents": 0,
+   "total_cents": 6885,
+   "status": "done"
+  },
+  {
+   "id": "APP-5139",
+   "placed": "2026-10-19",
+   "updated": "2026-10-20",
+   "customer": {
+    "name": "Liam Rossi",
+    "email": "liam.rossi95@example.com"
+   },
+   "item": {
+    "sku": "HK-2032",
+    "qty": 1,
+    "price_cents": 2950
+   },
+   "shipping_cents": 0,
+   "total_cents": 2950,
+   "status": "done"
+  },
+  {
+   "id": "APP-5126",
+   "placed": "2026-10-05",
+   "updated": "2026-10-06",
+   "customer": {
+    "name": "Liam Jensen",
+    "email": "liam.jensen82@example.com"
+   },
+   "item": {
+    "sku": "HK-2023",
+    "qty": 5,
+    "price_cents": 3295
+   },
+   "shipping_cents": 0,
+   "total_cents": 16475,
+   "status": "done"
+  },
+  {
+   "id": "APP-5108",
+   "placed": "2026-09-26",
+   "updated": "2026-09-27",
+   "customer": {
+    "name": "Felix Ortiz",
+    "email": "felix.ortiz64@example.com"
+   },
+   "item": {
+    "sku": "HK-2065",
+    "qty": 1,
+    "price_cents": 1295
+   },
+   "shipping_cents": 495,
+   "total_cents": 1790,
+   "status": "done"
+  },
+  {
+   "id": "APP-5076",
+   "placed": "2026-10-21",
+   "updated": "2026-10-22",
+   "customer": {
+    "name": "Lucía Rossi",
+    "email": "lucia.rossi32@example.com"
+   },
+   "item": {
+    "sku": "HK-2037",
+    "qty": 2,
+    "price_cents": 2399
+   },
+   "shipping_cents": 0,
+   "total_cents": 4798,
+   "status": "done"
+  },
+  {
+   "id": "APP-5062",
+   "placed": "2026-09-30",
+   "updated": "2026-10-01",
+   "customer": {
+    "name": "Zoë Müller",
+    "email": "zoe.muller18@example.com"
+   },
+   "item": {
+    "sku": "HK-2007",
+    "qty": 1,
+    "price_cents": 3599
+   },
+   "shipping_cents": 750,
+   "total_cents": 4349,
+   "status": "done"
+  },
+  {
+   "id": "APP-5128",
+   "placed": "2026-09-01",
+   "updated": "2026-09-02",
+   "customer": {
+    "name": "Björn Dubois",
+    "email": "bjorn.dubois84@example.com"
+   },
+   "item": {
+    "sku": "HK-2012",
+    "qty": 2,
+    "price_cents": 2095
+   },
+   "shipping_cents": 0,
+   "total_cents": 4190,
+   "status": "done"
+  },
+  {
+   "id": "APP-5091",
+   "placed": "2026-09-20",
+   "updated": "2026-09-21",
+   "customer": {
+    "name": "Chloé Novak",
+    "email": "chloe.novak47@example.com"
+   },
+   "item": {
+    "sku": "HK-2067",
+    "qty": 5,
+    "price_cents": 1599
+   },
+   "shipping_cents": 750,
+   "total_cents": 8745,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5087",
+   "placed": "2026-09-19",
+   "updated": "2026-09-20",
+   "customer": {
+    "name": "Emma Silva",
+    "email": "emma.silva43@example.com"
+   },
+   "item": {
+    "sku": "HK-2063",
+    "qty": 1,
+    "price_cents": 3095
+   },
+   "shipping_cents": 0,
+   "total_cents": 3095,
+   "status": "done"
+  },
+  {
+   "id": "APP-5018",
+   "placed": "2026-10-05",
+   "updated": "2026-10-06",
+   "customer": {
+    "name": "Noah Müller",
+    "email": "noah.muller71@example.com"
+   },
+   "item": {
+    "sku": "HK-2022",
+    "qty": 3,
+    "price_cents": 10895
+   },
+   "shipping_cents": 0,
+   "total_cents": 32685,
+   "status": "done"
+  },
+  {
+   "id": "APP-5032",
+   "placed": "2026-09-22",
+   "updated": "2026-09-23",
+   "customer": {
+    "name": "Anna Dubois",
+    "email": "anna.dubois85@example.com"
+   },
+   "item": {
+    "sku": "HK-2057",
+    "qty": 1,
+    "price_cents": 4400
+   },
+   "shipping_cents": 0,
+   "total_cents": 4400,
+   "status": "done"
+  },
+  {
+   "id": "APP-5055",
+   "placed": "2026-10-17",
+   "updated": "2026-10-18",
+   "customer": {
+    "name": "Liam Müller",
+    "email": "liam.muller11@example.com"
+   },
+   "item": {
+    "sku": "HK-2062",
+    "qty": 2,
+    "price_cents": 2799
+   },
+   "shipping_cents": 0,
+   "total_cents": 5598,
+   "status": "done"
+  },
+  {
+   "id": "APP-5097",
+   "placed": "2026-09-24",
+   "updated": "2026-09-25",
+   "customer": {
+    "name": "Kenji Dubois",
+    "email": "kenji.dubois53@example.com"
+   },
+   "item": {
+    "sku": "HK-2004",
+    "qty": 3,
+    "price_cents": 3995
+   },
+   "shipping_cents": 0,
+   "total_cents": 11985,
+   "status": "done"
+  },
+  {
+   "id": "APP-5119",
+   "placed": "2026-09-02",
+   "updated": "2026-09-03",
+   "customer": {
+    "name": "Noah Brown",
+    "email": "noah.brown75@example.com"
+   },
+   "item": {
+    "sku": "HK-2053",
+    "qty": 1,
+    "price_cents": 999
+   },
+   "shipping_cents": 0,
+   "total_cents": 999,
+   "status": "done"
+  },
+  {
+   "id": "APP-5024",
+   "placed": "2026-09-01",
+   "updated": "2026-09-02",
+   "customer": {
+    "name": "Omar Müller",
+    "email": "omar.muller77@example.com"
+   },
+   "item": {
+    "sku": "HK-2051",
+    "qty": 5,
+    "price_cents": 1850
+   },
+   "shipping_cents": 0,
+   "total_cents": 9250,
+   "status": "done"
+  },
+  {
+   "id": "APP-5067",
+   "placed": "2026-10-29",
+   "updated": "2026-10-30",
+   "customer": {
+    "name": "José Jensen",
+    "email": "jose.jensen23@example.com"
+   },
+   "item": {
+    "sku": "HK-2055",
+    "qty": 2,
+    "price_cents": 14550
+   },
+   "shipping_cents": 0,
+   "total_cents": 29100,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5041",
+   "placed": "2026-09-18",
+   "updated": "2026-09-19",
+   "customer": {
+    "name": "Kenji Müller",
+    "email": "kenji.muller94@example.com"
+   },
+   "item": {
+    "sku": "HK-2075",
+    "qty": 1,
+    "price_cents": 4000
+   },
+   "shipping_cents": 0,
+   "total_cents": 4000,
+   "status": "done"
+  },
+  {
+   "id": "APP-5140",
+   "placed": "2026-09-12",
+   "updated": "2026-09-13",
+   "customer": {
+    "name": "José Jensen",
+    "email": "jose.jensen96@example.com"
+   },
+   "item": {
+    "sku": "HK-2015",
+    "qty": 2,
+    "price_cents": 21999
+   },
+   "shipping_cents": 0,
+   "total_cents": 43998,
+   "status": "done"
+  },
+  {
+   "id": "APP-5074",
+   "placed": "2026-10-16",
+   "updated": "2026-10-17",
+   "customer": {
+    "name": "Lucía Dubois",
+    "email": "lucia.dubois30@example.com"
+   },
+   "item": {
+    "sku": "HK-2051",
+    "qty": 1,
+    "price_cents": 1850
+   },
+   "shipping_cents": 750,
+   "total_cents": 2600,
+   "status": "done"
+  },
+  {
+   "id": "APP-5040",
+   "placed": "2026-10-19",
+   "updated": "2026-10-20",
+   "customer": {
+    "name": "Zoë Dubois",
+    "email": "zoe.dubois93@example.com"
+   },
+   "item": {
+    "sku": "HK-2073",
+    "qty": 2,
+    "price_cents": 2700
+   },
+   "shipping_cents": 0,
+   "total_cents": 5400,
+   "status": "done"
+  },
+  {
+   "id": "APP-5085",
+   "placed": "2026-10-28",
+   "updated": "2026-10-29",
+   "customer": {
+    "name": "Liam Müller",
+    "email": "liam.muller41@example.com"
+   },
+   "item": {
+    "sku": "HK-2024",
+    "qty": 2,
+    "price_cents": 6500
+   },
+   "shipping_cents": 750,
+   "total_cents": 13750,
+   "status": "done"
+  },
+  {
+   "id": "APP-5022",
+   "placed": "2026-10-28",
+   "updated": "2026-10-29",
+   "customer": {
+    "name": "Zoë Brown",
+    "email": "zoe.brown75@example.com"
+   },
+   "item": {
+    "sku": "HK-2049",
+    "qty": 1,
+    "price_cents": 1495
+   },
+   "shipping_cents": 495,
+   "total_cents": 1990,
+   "status": "done"
+  },
+  {
+   "id": "APP-5089",
+   "placed": "2026-10-24",
+   "updated": "2026-10-25",
+   "customer": {
+    "name": "Liam Carter",
+    "email": "liam.carter45@example.com"
+   },
+   "item": {
+    "sku": "HK-2037",
+    "qty": 1,
+    "price_cents": 2399
+   },
+   "shipping_cents": 0,
+   "total_cents": 2399,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5046",
+   "placed": "2026-09-27",
+   "updated": "2026-09-28",
+   "customer": {
+    "name": "Priya Rossi",
+    "email": "priya.rossi2@example.com"
+   },
+   "item": {
+    "sku": "HK-2026",
+    "qty": 1,
+    "price_cents": 3195
+   },
+   "shipping_cents": 750,
+   "total_cents": 3945,
+   "status": "done"
+  },
+  {
+   "id": "APP-5084",
+   "placed": "2026-10-22",
+   "updated": "2026-10-23",
+   "customer": {
+    "name": "Noah Jensen",
+    "email": "noah.jensen40@example.com"
+   },
+   "item": {
+    "sku": "HK-2068",
+    "qty": 1,
+    "price_cents": 2600
+   },
+   "shipping_cents": 495,
+   "total_cents": 3095,
+   "status": "done"
+  },
+  {
+   "id": "APP-5129",
+   "placed": "2026-09-22",
+   "updated": "2026-09-23",
+   "customer": {
+    "name": "Kenji Novak",
+    "email": null
+   },
+   "item": {
+    "sku": "HK-2066",
+    "qty": 1,
+    "price_cents": 6350
+   },
+   "shipping_cents": 750,
+   "total_cents": 7100,
+   "status": "done"
+  },
+  {
+   "id": "APP-5134",
+   "placed": "2026-09-02",
+   "updated": "2026-09-03",
+   "customer": {
+    "name": "Kenji Nguyen",
+    "email": "kenji.nguyen90@example.com"
+   },
+   "item": {
+    "sku": "HK-2066",
+    "qty": 5,
+    "price_cents": 6350
+   },
+   "shipping_cents": 495,
+   "total_cents": 32245,
+   "status": "done"
+  },
+  {
+   "id": "APP-5135",
+   "placed": "2026-10-15",
+   "updated": "2026-10-16",
+   "customer": {
+    "name": "Emma Brown",
+    "email": "emma.brown91@example.com"
+   },
+   "item": {
+    "sku": "HK-2028",
+    "qty": 1,
+    "price_cents": 9895
+   },
+   "shipping_cents": 0,
+   "total_cents": 9895,
+   "status": "done"
+  },
+  {
+   "id": "APP-5058",
+   "placed": "2026-09-05",
+   "updated": "2026-09-06",
+   "customer": {
+    "name": "José Tanaka",
+    "email": "jose.tanaka14@example.com"
+   },
+   "item": {
+    "sku": "HK-2052",
+    "qty": 5,
+    "price_cents": 2399
+   },
+   "shipping_cents": 0,
+   "total_cents": 11995,
+   "status": "done"
+  },
+  {
+   "id": "APP-5060",
+   "placed": "2026-09-30",
+   "updated": "2026-10-01",
+   "customer": {
+    "name": "Olivia Dubois",
+    "email": "olivia.dubois16@example.com"
+   },
+   "item": {
+    "sku": "HK-2058",
+    "qty": 1,
+    "price_cents": 6500
+   },
+   "shipping_cents": 0,
+   "total_cents": 6500,
+   "status": "done"
+  },
+  {
+   "id": "APP-5125",
+   "placed": "2026-10-03",
+   "updated": "2026-10-04",
+   "customer": {
+    "name": "Marta Khan",
+    "email": "marta.khan81@example.com"
+   },
+   "item": {
+    "sku": "HK-2006",
+    "qty": 1,
+    "price_cents": 13950
+   },
+   "shipping_cents": 0,
+   "total_cents": 13950,
+   "status": "done"
+  },
+  {
+   "id": "APP-5061",
+   "placed": "2026-09-03",
+   "updated": "2026-09-04",
+   "customer": {
+    "name": "José Dubois",
+    "email": "jose.dubois17@example.com"
+   },
+   "item": {
+    "sku": "HK-2045",
+    "qty": 1,
+    "price_cents": 3195
+   },
+   "shipping_cents": 0,
+   "total_cents": 3195,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5056",
+   "placed": "2026-10-18",
+   "updated": "2026-10-19",
+   "customer": {
+    "name": "Kenji Tanaka",
+    "email": "kenji.tanaka12@example.com"
+   },
+   "item": {
+    "sku": "HK-2075",
+    "qty": 2,
+    "price_cents": 4000
+   },
+   "shipping_cents": 0,
+   "total_cents": 8000,
+   "status": "done"
+  },
+  {
+   "id": "APP-5121",
+   "placed": "2026-10-15",
+   "updated": "2026-10-16",
+   "customer": {
+    "name": "Emma Rossi",
+    "email": "emma.rossi77@example.com"
+   },
+   "item": {
+    "sku": "HK-2072",
+    "qty": 2,
+    "price_cents": 3300
+   },
+   "shipping_cents": 750,
+   "total_cents": 7350,
+   "status": "done"
+  },
+  {
+   "id": "APP-5028",
+   "placed": "2026-09-20",
+   "updated": "2026-09-21",
+   "customer": {
+    "name": "Anna Tanaka",
+    "email": "anna.tanaka81@example.com"
+   },
+   "item": {
+    "sku": "HK-2022",
+    "qty": 2,
+    "price_cents": 10895
+   },
+   "shipping_cents": 0,
+   "total_cents": 21790,
+   "status": "done"
+  },
+  {
+   "id": "APP-5063",
+   "placed": "2026-10-09",
+   "updated": "2026-10-10",
+   "customer": {
+    "name": "Kenji Silva",
+    "email": "kenji.silva19@example.com"
+   },
+   "item": {
+    "sku": "HK-2021",
+    "qty": 5,
+    "price_cents": 1795
+   },
+   "shipping_cents": 495,
+   "total_cents": 9470,
+   "status": "done"
+  },
+  {
+   "id": "APP-5138",
+   "placed": "2026-10-01",
+   "updated": "2026-10-02",
+   "customer": {
+    "name": "Lucía Ortiz",
+    "email": "lucia.ortiz94@example.com"
+   },
+   "item": {
+    "sku": "HK-2013",
+    "qty": 1,
+    "price_cents": 3995
+   },
+   "shipping_cents": 0,
+   "total_cents": 3995,
+   "status": "done"
+  },
+  {
+   "id": "APP-5008",
+   "placed": "2026-10-24",
+   "updated": "2026-10-25",
+   "customer": {
+    "name": "Anna Ortiz",
+    "email": "anna.ortiz61@example.com"
+   },
+   "item": {
+    "sku": "HK-2040",
+    "qty": 2,
+    "price_cents": 16600
+   },
+   "shipping_cents": 0,
+   "total_cents": 33200,
+   "status": "done"
+  },
+  {
+   "id": "APP-5051",
+   "placed": "2026-10-02",
+   "updated": "2026-10-03",
+   "customer": {
+    "name": "Lucía Nguyen",
+    "email": "lucia.nguyen7@example.com"
+   },
+   "item": {
+    "sku": "HK-2024",
+    "qty": 1,
+    "price_cents": 6500
+   },
+   "shipping_cents": 750,
+   "total_cents": 7250,
+   "status": "done"
+  },
+  {
+   "id": "APP-5098",
+   "placed": "2026-10-29",
+   "updated": "2026-10-30",
+   "customer": {
+    "name": "Chloé Rossi",
+    "email": "chloe.rossi54@example.com"
+   },
+   "item": {
+    "sku": "HK-2069",
+    "qty": 1,
+    "price_cents": 17650
+   },
+   "shipping_cents": 0,
+   "total_cents": 17650,
+   "status": "done"
+  },
+  {
+   "id": "APP-5079",
+   "placed": "2026-10-06",
+   "updated": "2026-10-07",
+   "customer": {
+    "name": "Chloé Brown",
+    "email": "chloe.brown35@example.com"
+   },
+   "item": {
+    "sku": "HK-2022",
+    "qty": 3,
+    "price_cents": 10895
+   },
+   "shipping_cents": 0,
+   "total_cents": 32685,
+   "status": "done"
+  },
+  {
+   "id": "APP-5005",
+   "placed": "2026-09-22",
+   "updated": "2026-09-23",
+   "customer": {
+    "name": "Olivia Jensen",
+    "email": "olivia.jensen58@example.com"
+   },
+   "item": {
+    "sku": "HK-2045",
+    "qty": 5,
+    "price_cents": 3195
+   },
+   "shipping_cents": 495,
+   "total_cents": 16470,
+   "status": "done"
+  },
+  {
+   "id": "APP-5026",
+   "placed": "2026-09-24",
+   "updated": "2026-09-25",
+   "customer": {
+    "name": "Priya Ortiz",
+    "email": "priya.ortiz79@example.com"
+   },
+   "item": {
+    "sku": "HK-2051",
+    "qty": 1,
+    "price_cents": 1850
+   },
+   "shipping_cents": 0,
+   "total_cents": 1850,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5107",
+   "placed": "2026-10-09",
+   "updated": "2026-10-10",
+   "customer": {
+    "name": "José Novak",
+    "email": "jose.novak63@example.com"
+   },
+   "item": {
+    "sku": "HK-2065",
+    "qty": 2,
+    "price_cents": 1295
+   },
+   "shipping_cents": 495,
+   "total_cents": 3085,
+   "status": "done"
+  },
+  {
+   "id": "APP-5083",
+   "placed": "2026-10-01",
+   "updated": "2026-10-02",
+   "customer": {
+    "name": "Noah Novak",
+    "email": "noah.novak39@example.com"
+   },
+   "item": {
+    "sku": "HK-2047",
+    "qty": 1,
+    "price_cents": 1650
+   },
+   "shipping_cents": 0,
+   "total_cents": 1650,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5145",
+   "placed": "2026-09-24",
+   "updated": "2026-09-25",
+   "customer": {
+    "name": "Emma Brown",
+    "email": "emma.brown4@example.com"
+   },
+   "item": {
+    "sku": "HK-2027",
+    "qty": 2,
+    "price_cents": 6495
+   },
+   "shipping_cents": 750,
+   "total_cents": 13740,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5101",
+   "placed": "2026-10-22",
+   "updated": "2026-10-23",
+   "customer": {
+    "name": "Lucía Jensen",
+    "email": "lucia.jensen57@example.com"
+   },
+   "item": {
+    "sku": "HK-2060",
+    "qty": 1,
+    "price_cents": 5450
+   },
+   "shipping_cents": 0,
+   "total_cents": 5450,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5106",
+   "placed": "2026-10-14",
+   "updated": "2026-10-15",
+   "customer": {
+    "name": "Liam Khan",
+    "email": "liam.khan62@example.com"
+   },
+   "item": {
+    "sku": "HK-2025",
+    "qty": 1,
+    "price_cents": 1050
+   },
+   "shipping_cents": 750,
+   "total_cents": 1800,
+   "status": "done"
+  },
+  {
+   "id": "APP-5023",
+   "placed": "2026-10-01",
+   "updated": "2026-10-02",
+   "customer": {
+    "name": "Chloé Brown",
+    "email": "chloe.brown76@example.com"
+   },
+   "item": {
+    "sku": "HK-2073",
+    "qty": 1,
+    "price_cents": 2700
+   },
+   "shipping_cents": 750,
+   "total_cents": 3450,
+   "status": "done"
+  },
+  {
+   "id": "APP-5118",
+   "placed": "2026-09-08",
+   "updated": "2026-09-09",
+   "customer": {
+    "name": "Marta Rossi",
+    "email": "marta.rossi74@example.com"
+   },
+   "item": {
+    "sku": "HK-2000",
+    "qty": 1,
+    "price_cents": 10995
+   },
+   "shipping_cents": 750,
+   "total_cents": 11745,
+   "status": "done"
+  },
+  {
+   "id": "APP-5130",
+   "placed": "2026-10-24",
+   "updated": "2026-10-25",
+   "customer": {
+    "name": "Zoë Khan",
+    "email": "zoe.khan86@example.com"
+   },
+   "item": {
+    "sku": "HK-2013",
+    "qty": 1,
+    "price_cents": 3995
+   },
+   "shipping_cents": 0,
+   "total_cents": 3995,
+   "status": "done"
+  },
+  {
+   "id": "APP-5012",
+   "placed": "2026-09-25",
+   "updated": "2026-09-26",
+   "customer": {
+    "name": "Liam Müller",
+    "email": "liam.muller65@example.com"
+   },
+   "item": {
+    "sku": "HK-2015",
+    "qty": 3,
+    "price_cents": 21999
+   },
+   "shipping_cents": 0,
+   "total_cents": 65997,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5142",
+   "placed": "2026-10-03",
+   "updated": "2026-10-04",
+   "customer": {
+    "name": "Zoë Khan",
+    "email": "zoe.khan1@example.com"
+   },
+   "item": {
+    "sku": "HK-2044",
+    "qty": 1,
+    "price_cents": 2700
+   },
+   "shipping_cents": 0,
+   "total_cents": 2700,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5152",
+   "placed": "2026-10-14",
+   "updated": "2026-10-15",
+   "customer": {
+    "name": "Kenji Nguyen",
+    "email": "kenji.nguyen11@example.com"
+   },
+   "item": {
+    "sku": "HK-2060",
+    "qty": 3,
+    "price_cents": 5450
+   },
+   "shipping_cents": 0,
+   "total_cents": 16350,
+   "status": "done"
+  },
+  {
+   "id": "APP-5146",
+   "placed": "2026-10-24",
+   "updated": "2026-10-25",
+   "customer": {
+    "name": "Priya Müller",
+    "email": "priya.muller5@example.com"
+   },
+   "item": {
+    "sku": "HK-2023",
+    "qty": 2,
+    "price_cents": 3295
+   },
+   "shipping_cents": 0,
+   "total_cents": 6590,
+   "status": "done"
+  },
+  {
+   "id": "APP-5013",
+   "placed": "2026-09-19",
+   "updated": "2026-09-20",
+   "customer": {
+    "name": "Omar Nguyen",
+    "email": "omar.nguyen66@example.com"
+   },
+   "item": {
+    "sku": "HK-2023",
+    "qty": 1,
+    "price_cents": 3295
+   },
+   "shipping_cents": 495,
+   "total_cents": 3790,
+   "status": "done"
+  },
+  {
+   "id": "APP-5031",
+   "placed": "2026-10-02",
+   "updated": "2026-10-03",
+   "customer": {
+    "name": "Olivia Müller",
+    "email": "olivia.muller84@example.com"
+   },
+   "item": {
+    "sku": "HK-2030",
+    "qty": 2,
+    "price_cents": 2800
+   },
+   "shipping_cents": 495,
+   "total_cents": 6095,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5048",
+   "placed": "2026-09-27",
+   "updated": "2026-09-28",
+   "customer": {
+    "name": "Priya Rossi",
+    "email": "priya.rossi4@example.com"
+   },
+   "item": {
+    "sku": "HK-2078",
+    "qty": 1,
+    "price_cents": 1750
+   },
+   "shipping_cents": 495,
+   "total_cents": 2245,
+   "status": "done"
+  },
+  {
+   "id": "APP-5154",
+   "placed": "2026-10-18",
+   "updated": "2026-10-19",
+   "customer": {
+    "name": "Omar Jensen",
+    "email": "omar.jensen13@example.com"
+   },
+   "item": {
+    "sku": "HK-2050",
+    "qty": 2,
+    "price_cents": 1695
+   },
+   "shipping_cents": 0,
+   "total_cents": 3390,
+   "status": "done"
+  },
+  {
+   "id": "APP-5110",
+   "placed": "2026-09-14",
+   "updated": "2026-09-15",
+   "customer": {
+    "name": "Noah Khan",
+    "email": "noah.khan66@example.com"
+   },
+   "item": {
+    "sku": "HK-2044",
+    "qty": 1,
+    "price_cents": 2700
+   },
+   "shipping_cents": 0,
+   "total_cents": 2700,
+   "status": "done"
+  },
+  {
+   "id": "APP-5078",
+   "placed": "2026-09-24",
+   "updated": "2026-09-25",
+   "customer": {
+    "name": "Kenji Novak",
+    "email": "kenji.novak34@example.com"
+   },
+   "item": {
+    "sku": "HK-2014",
+    "qty": 2,
+    "price_cents": 8600
+   },
+   "shipping_cents": 0,
+   "total_cents": 17200,
+   "status": "done"
+  },
+  {
+   "id": "APP-5044",
+   "placed": "2026-09-12",
+   "updated": "2026-09-13",
+   "customer": {
+    "name": "Liam Carter",
+    "email": "liam.carter0@example.com"
+   },
+   "item": {
+    "sku": "HK-2002",
+    "qty": 2,
+    "price_cents": 11899
+   },
+   "shipping_cents": 0,
+   "total_cents": 23798,
+   "status": "done"
+  },
+  {
+   "id": "APP-5029",
+   "placed": "2026-09-06",
+   "updated": "2026-09-07",
+   "customer": {
+    "name": "Omar Dubois",
+    "email": "omar.dubois82@example.com"
+   },
+   "item": {
+    "sku": "HK-2013",
+    "qty": 3,
+    "price_cents": 3995
+   },
+   "shipping_cents": 750,
+   "total_cents": 12735,
+   "status": "done"
+  },
+  {
+   "id": "APP-5120",
+   "placed": "2026-10-08",
+   "updated": "2026-10-09",
+   "customer": {
+    "name": "Liam Jensen",
+    "email": "liam.jensen76@example.com"
+   },
+   "item": {
+    "sku": "HK-2035",
+    "qty": 2,
+    "price_cents": 15095
+   },
+   "shipping_cents": 495,
+   "total_cents": 30685,
+   "status": "done"
+  },
+  {
+   "id": "APP-5072",
+   "placed": "2026-10-16",
+   "updated": "2026-10-17",
+   "customer": {
+    "name": "Priya Rossi",
+    "email": "priya.rossi28@example.com"
+   },
+   "item": {
+    "sku": "HK-2002",
+    "qty": 2,
+    "price_cents": 11899
+   },
+   "shipping_cents": 0,
+   "total_cents": 23798,
+   "status": "done"
+  },
+  {
+   "id": "APP-5115",
+   "placed": "2026-09-13",
+   "updated": "2026-09-14",
+   "customer": {
+    "name": "Omar Jensen",
+    "email": "omar.jensen71@example.com"
+   },
+   "item": {
+    "sku": "HK-2071",
+    "qty": 2,
+    "price_cents": 1795
+   },
+   "shipping_cents": 0,
+   "total_cents": 3590,
+   "status": "done"
+  },
+  {
+   "id": "APP-5127",
+   "placed": "2026-09-18",
+   "updated": "2026-09-19",
+   "customer": {
+    "name": "Emma Ortiz",
+    "email": "emma.ortiz83@example.com"
+   },
+   "item": {
+    "sku": "HK-2040",
+    "qty": 5,
+    "price_cents": 16600
+   },
+   "shipping_cents": 495,
+   "total_cents": 83495,
+   "status": "done"
+  },
+  {
+   "id": "APP-5058",
+   "placed": "2026-09-05",
+   "updated": "2026-09-15",
+   "customer": {
+    "name": "José Tanaka",
+    "email": "jose.tanaka14@example.com"
+   },
+   "item": {
+    "sku": "HK-2052",
+    "qty": 5,
+    "price_cents": 2399
+   },
+   "shipping_cents": 0,
+   "total_cents": 11995,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5000",
+   "placed": "2026-09-04",
+   "updated": "2026-09-05",
+   "customer": {
+    "name": "Björn Brown",
+    "email": "bjorn.brown53@example.com"
+   },
+   "item": {
+    "sku": "HK-2021",
+    "qty": 1,
+    "price_cents": 1795
+   },
+   "shipping_cents": 495,
+   "total_cents": 2290,
+   "status": "done"
+  },
+  {
+   "id": "APP-5073",
+   "placed": "2026-09-30",
+   "updated": "2026-10-01",
+   "customer": {
+    "name": "Björn Carter",
+    "email": "bjorn.carter29@example.com"
+   },
+   "item": {
+    "sku": "HK-2073",
+    "qty": 3,
+    "price_cents": 2700
+   },
+   "shipping_cents": 750,
+   "total_cents": 8850,
+   "status": "done"
+  },
+  {
+   "id": "APP-5093",
+   "placed": "2026-09-23",
+   "updated": "2026-09-24",
+   "customer": {
+    "name": "Lucía Carter",
+    "email": "lucia.carter49@example.com"
+   },
+   "item": {
+    "sku": "HK-2047",
+    "qty": 1,
+    "price_cents": 1650
+   },
+   "shipping_cents": 0,
+   "total_cents": 1650,
+   "status": "done"
+  },
+  {
+   "id": "APP-5057",
+   "placed": "2026-09-07",
+   "updated": "2026-09-08",
+   "customer": {
+    "name": "Liam Dubois",
+    "email": "liam.dubois13@example.com"
+   },
+   "item": {
+    "sku": "HK-2029",
+    "qty": 5,
+    "price_cents": 3395
+   },
+   "shipping_cents": 0,
+   "total_cents": 16975,
+   "status": "done"
+  },
+  {
+   "id": "APP-5082",
+   "placed": "2026-09-04",
+   "updated": "2026-09-05",
+   "customer": {
+    "name": "Priya Tanaka",
+    "email": "priya.tanaka38@example.com"
+   },
+   "item": {
+    "sku": "HK-2034",
+    "qty": 2,
+    "price_cents": 6095
+   },
+   "shipping_cents": 495,
+   "total_cents": 12685,
+   "status": "done"
+  },
+  {
+   "id": "APP-5006",
+   "placed": "2026-09-30",
+   "updated": "2026-10-01",
+   "customer": {
+    "name": "Liam Rossi",
+    "email": "liam.rossi59@example.com"
+   },
+   "item": {
+    "sku": "HK-2034",
+    "qty": 5,
+    "price_cents": 6095
+   },
+   "shipping_cents": 750,
+   "total_cents": 31225,
+   "status": "done"
+  },
+  {
+   "id": "APP-5147",
+   "placed": "2026-09-27",
+   "updated": "2026-09-28",
+   "customer": {
+    "name": "José Khan",
+    "email": "jose.khan6@example.com"
+   },
+   "item": {
+    "sku": "HK-2048",
+    "qty": 2,
+    "price_cents": 16895
+   },
+   "shipping_cents": 0,
+   "total_cents": 33790,
+   "status": "done"
+  },
+  {
+   "id": "APP-5045",
+   "placed": "2026-10-15",
+   "updated": "2026-10-16",
+   "customer": {
+    "name": "Olivia Brown",
+    "email": "olivia.brown1@example.com"
+   },
+   "item": {
+    "sku": "HK-2075",
+    "qty": 1,
+    "price_cents": 4000
+   },
+   "shipping_cents": 750,
+   "total_cents": 4750,
+   "status": "done"
+  },
+  {
+   "id": "APP-5090",
+   "placed": "2026-10-02",
+   "updated": "2026-10-03",
+   "customer": {
+    "name": "Björn Dubois",
+    "email": "bjorn.dubois46@example.com"
+   },
+   "item": {
+    "sku": "HK-2042",
+    "qty": 2,
+    "price_cents": 1295
+   },
+   "shipping_cents": 495,
+   "total_cents": 3085,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5137",
+   "placed": "2026-09-03",
+   "updated": "2026-09-04",
+   "customer": {
+    "name": "Lucía Novak",
+    "email": "lucia.novak93@example.com"
+   },
+   "item": {
+    "sku": "HK-2009",
+    "qty": 1,
+    "price_cents": 1650
+   },
+   "shipping_cents": 750,
+   "total_cents": 2400,
+   "status": "done"
+  },
+  {
+   "id": "APP-5095",
+   "placed": "not set",
+   "updated": "2026-09-22",
+   "customer": {
+    "name": "José Müller",
+    "email": "jose.muller51@example.com"
+   },
+   "item": {
+    "sku": "HK-2019",
+    "qty": 1,
+    "price_cents": 2295
+   },
+   "shipping_cents": 0,
+   "total_cents": 2295,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5047",
+   "placed": "2026-10-16",
+   "updated": "2026-10-17",
+   "customer": {
+    "name": "Omar Carter",
+    "email": "omar.carter3@example.com"
+   },
+   "item": {
+    "sku": "HK-2022",
+    "qty": 2,
+    "price_cents": 10895
+   },
+   "shipping_cents": 0,
+   "total_cents": 21790,
+   "status": "done"
+  },
+  {
+   "id": "APP-5159",
+   "placed": "2026-09-15",
+   "updated": "2026-09-16",
+   "customer": {
+    "name": "Marta Novak",
+    "email": "marta.novak18@example.com"
+   },
+   "item": {
+    "sku": "HK-2013",
+    "qty": 1,
+    "price_cents": 3995
+   },
+   "shipping_cents": 750,
+   "total_cents": 4745,
+   "status": "done"
+  },
+  {
+   "id": "APP-5143",
+   "placed": "2026-10-04",
+   "updated": "2026-10-05",
+   "customer": {
+    "name": "Emma Jensen",
+    "email": "emma.jensen2@example.com"
+   },
+   "item": {
+    "sku": "HK-2008",
+    "qty": 1,
+    "price_cents": 2399
+   },
+   "shipping_cents": 0,
+   "total_cents": 2399,
+   "status": "done"
+  },
+  {
+   "id": "APP-5064",
+   "placed": "2026-09-06",
+   "updated": "2026-09-07",
+   "customer": {
+    "name": "Björn Khan",
+    "email": "bjorn.khan20@example.com"
+   },
+   "item": {
+    "sku": "HK-2078",
+    "qty": 1,
+    "price_cents": 1750
+   },
+   "shipping_cents": 0,
+   "total_cents": 1750,
+   "status": "done"
+  },
+  {
+   "id": "APP-5054",
+   "placed": "2026-09-11",
+   "updated": "2026-09-12",
+   "customer": {
+    "name": "Omar Carter",
+    "email": "omar.carter10@example.com"
+   },
+   "item": {
+    "sku": "HK-2005",
+    "qty": 1,
+    "price_cents": 2199
+   },
+   "shipping_cents": 0,
+   "total_cents": 2199,
+   "status": "done"
+  },
+  {
+   "id": "APP-5116",
+   "placed": "2026-10-23",
+   "updated": "2026-10-24",
+   "customer": {
+    "name": "Chloé Novak",
+    "email": "chloe.novak72@example.com"
+   },
+   "item": {
+    "sku": "HK-2048",
+    "qty": 1,
+    "price_cents": 16895
+   },
+   "shipping_cents": 0,
+   "total_cents": 16895,
+   "status": "done"
+  },
+  {
+   "id": "APP-5123",
+   "placed": "2026-09-30",
+   "updated": "2026-10-01",
+   "customer": {
+    "name": "Anna Nguyen",
+    "email": "anna.nguyen79@example.com"
+   },
+   "item": {
+    "sku": "HK-2020",
+    "qty": 2,
+    "price_cents": 3199
+   },
+   "shipping_cents": 495,
+   "total_cents": 6893,
+   "status": "done"
+  },
+  {
+   "id": "APP-5030",
+   "placed": "2026-10-17",
+   "updated": "2026-10-18",
+   "customer": {
+    "name": "Anna Silva",
+    "email": "anna.silva83@example.com"
+   },
+   "item": {
+    "sku": "HK-2024",
+    "qty": 1,
+    "price_cents": 6500
+   },
+   "shipping_cents": 0,
+   "total_cents": 6500,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5033",
+   "placed": "2026-10-31",
+   "updated": "2026-11-01",
+   "customer": {
+    "name": "José Ortiz",
+    "email": "jose.ortiz86@example.com"
+   },
+   "item": {
+    "sku": "HK-2051",
+    "qty": 1,
+    "price_cents": 1850
+   },
+   "shipping_cents": 750,
+   "total_cents": 2600,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5141",
+   "placed": "2026-10-31",
+   "updated": "2026-11-01",
+   "customer": {
+    "name": "Zoë Brown",
+    "email": "zoe.brown0@example.com"
+   },
+   "item": {
+    "sku": "HK-2003",
+    "qty": 1,
+    "price_cents": 1899
+   },
+   "shipping_cents": 495,
+   "total_cents": 2394,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5148",
+   "placed": "2026-10-02",
+   "updated": "2026-10-03",
+   "customer": {
+    "name": "Noah Müller",
+    "email": "noah.muller7@example.com"
+   },
+   "item": {
+    "sku": "HK-2040",
+    "qty": 1,
+    "price_cents": 16600
+   },
+   "shipping_cents": 0,
+   "total_cents": 16600,
+   "status": "done"
+  },
+  {
+   "id": "APP-5003",
+   "placed": "2026-09-01",
+   "updated": "2026-09-02",
+   "customer": {
+    "name": "Zoë Khan",
+    "email": "zoe.khan56@example.com"
+   },
+   "item": {
+    "sku": "HK-2060",
+    "qty": 1,
+    "price_cents": 5450
+   },
+   "shipping_cents": 750,
+   "total_cents": 6200,
+   "status": "done"
+  },
+  {
+   "id": "APP-5135",
+   "placed": "2026-10-15",
+   "updated": "2026-10-25",
+   "customer": {
+    "name": "Emma Brown",
+    "email": "emma.brown91@example.com"
+   },
+   "item": {
+    "sku": "HK-2028",
+    "qty": 1,
+    "price_cents": 9895
+   },
+   "shipping_cents": 0,
+   "total_cents": 9895,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5020",
+   "placed": "2026-10-20",
+   "updated": "2026-10-21",
+   "customer": {
+    "name": "Liam Müller",
+    "email": "liam.muller73@example.com"
+   },
+   "item": {
+    "sku": "HK-2013",
+    "qty": 1,
+    "price_cents": 3995
+   },
+   "shipping_cents": 495,
+   "total_cents": 4490,
+   "status": "done"
+  },
+  {
+   "id": "APP-5081",
+   "placed": "2026-09-21",
+   "updated": "2026-09-22",
+   "customer": {
+    "name": "Omar Silva",
+    "email": "omar.silva37@example.com"
+   },
+   "item": {
+    "sku": "HK-2074",
+    "qty": 5,
+    "price_cents": 23850
+   },
+   "shipping_cents": 0,
+   "total_cents": 119250,
+   "status": "done"
+  },
+  {
+   "id": "APP-5096",
+   "placed": "2026-09-14",
+   "updated": "2026-09-15",
+   "customer": {
+    "name": "Marta Dubois",
+    "email": "marta.dubois52@example.com"
+   },
+   "item": {
+    "sku": "HK-2016",
+    "qty": 2,
+    "price_cents": 1350
+   },
+   "shipping_cents": 0,
+   "total_cents": 2700,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5043",
+   "placed": "2026-10-20",
+   "updated": "2026-10-21",
+   "customer": {
+    "name": "Zoë Müller",
+    "email": null
+   },
+   "item": {
+    "sku": "HK-2074",
+    "qty": 1,
+    "price_cents": 23850
+   },
+   "shipping_cents": 750,
+   "total_cents": 24600,
+   "status": "done"
+  },
+  {
+   "id": "APP-5131",
+   "placed": "2026-09-27",
+   "updated": "2026-09-28",
+   "customer": {
+    "name": "Omar Khan",
+    "email": "omar.khan87@example.com"
+   },
+   "item": {
+    "sku": "HK-2071",
+    "qty": 2,
+    "price_cents": 1795
+   },
+   "shipping_cents": 0,
+   "total_cents": 3590,
+   "status": "done"
+  },
+  {
+   "id": "APP-5039",
+   "placed": "2026-09-21",
+   "updated": "2026-09-22",
+   "customer": {
+    "name": "Lucía Brown",
+    "email": "lucia.brown92@example.com"
+   },
+   "item": {
+    "sku": "HK-2054",
+    "qty": 1,
+    "price_cents": 2100
+   },
+   "shipping_cents": 750,
+   "total_cents": 2850,
+   "status": "done"
+  },
+  {
+   "id": "APP-5070",
+   "placed": "2026-10-15",
+   "updated": "2026-10-16",
+   "customer": {
+    "name": "José Müller",
+    "email": "jose.muller26@example.com"
+   },
+   "item": {
+    "sku": "HK-2057",
+    "qty": 2,
+    "price_cents": 4400
+   },
+   "shipping_cents": 0,
+   "total_cents": 8800,
+   "status": "done"
+  },
+  {
+   "id": "APP-5065",
+   "placed": "2026-10-24",
+   "updated": "2026-10-25",
+   "customer": {
+    "name": "Emma Silva",
+    "email": "emma.silva21@example.com"
+   },
+   "item": {
+    "sku": "HK-2066",
+    "qty": 2,
+    "price_cents": 6350
+   },
+   "shipping_cents": 750,
+   "total_cents": 13450,
+   "status": "done"
+  },
+  {
+   "id": "APP-5011",
+   "placed": "2026-10-31",
+   "updated": "2026-11-01",
+   "customer": {
+    "name": "Liam Carter",
+    "email": "liam.carter64@example.com"
+   },
+   "item": {
+    "sku": "HK-2003",
+    "qty": 2,
+    "price_cents": 1899
+   },
+   "shipping_cents": 0,
+   "total_cents": 3798,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5027",
+   "placed": "2026-10-12",
+   "updated": "2026-10-13",
+   "customer": {
+    "name": "Emma Novak",
+    "email": "emma.novak80@example.com"
+   },
+   "item": {
+    "sku": "HK-2043",
+    "qty": 1,
+    "price_cents": 10550
+   },
+   "shipping_cents": 495,
+   "total_cents": 11045,
+   "status": "done"
+  },
+  {
+   "id": "APP-5036",
+   "placed": "2026-10-23",
+   "updated": "2026-10-24",
+   "customer": {
+    "name": "Priya Carter",
+    "email": "priya.carter89@example.com"
+   },
+   "item": {
+    "sku": "HK-2001",
+    "qty": 1,
+    "price_cents": 12099
+   },
+   "shipping_cents": 495,
+   "total_cents": 12594,
+   "status": "done"
+  },
+  {
+   "id": "APP-5069",
+   "placed": "2026-10-22",
+   "updated": "2026-10-23",
+   "customer": {
+    "name": "Chloé Tanaka",
+    "email": "chloe.tanaka25@example.com"
+   },
+   "item": {
+    "sku": "HK-2004",
+    "qty": 2,
+    "price_cents": 3995
+   },
+   "shipping_cents": 750,
+   "total_cents": 8740,
+   "status": "done"
+  },
+  {
+   "id": "APP-5066",
+   "placed": "2026-09-16",
+   "updated": "2026-09-17",
+   "customer": {
+    "name": "Omar Tanaka",
+    "email": "omar.tanaka22@example.com"
+   },
+   "item": {
+    "sku": "HK-2035",
+    "qty": 1,
+    "price_cents": 15095
+   },
+   "shipping_cents": 0,
+   "total_cents": 15095,
+   "status": "done"
+  },
+  {
+   "id": "APP-5016",
+   "placed": "2026-10-23",
+   "updated": "2026-10-24",
+   "customer": {
+    "name": "Kenji Carter",
+    "email": "kenji.carter69@example.com"
+   },
+   "item": {
+    "sku": "HK-2048",
+    "qty": 2,
+    "price_cents": 16895
+   },
+   "shipping_cents": 495,
+   "total_cents": 34285,
+   "status": "done"
+  },
+  {
+   "id": "APP-5124",
+   "placed": "2026-09-27",
+   "updated": "2026-09-28",
+   "customer": {
+    "name": "Anna Rossi",
+    "email": "anna.rossi80@example.com"
+   },
+   "item": {
+    "sku": "HK-2045",
+    "qty": 1,
+    "price_cents": 3195
+   },
+   "shipping_cents": 495,
+   "total_cents": 3690,
+   "status": "done"
+  },
+  {
+   "id": "APP-5094",
+   "placed": "2026-09-12",
+   "updated": "2026-09-13",
+   "customer": {
+    "name": "Björn Nguyen",
+    "email": "bjorn.nguyen50@example.com"
+   },
+   "item": {
+    "sku": "HK-2058",
+    "qty": 1,
+    "price_cents": 6500
+   },
+   "shipping_cents": 495,
+   "total_cents": 6995,
+   "status": "done"
+  },
+  {
+   "id": "APP-5062",
+   "placed": "2026-09-30",
+   "updated": "2026-10-01",
+   "customer": {
+    "name": "Zoë Müller",
+    "email": "zoe.muller18@example.com"
+   },
+   "item": {
+    "sku": "HK-2007",
+    "qty": 1,
+    "price_cents": 3599
+   },
+   "shipping_cents": 750,
+   "total_cents": 4349,
+   "status": "done"
+  },
+  {
+   "id": "APP-5106",
+   "placed": "2026-10-14",
+   "updated": "2026-10-15",
+   "customer": {
+    "name": "Liam Khan",
+    "email": "liam.khan62@example.com"
+   },
+   "item": {
+    "sku": "HK-2025",
+    "qty": 1,
+    "price_cents": 1050
+   },
+   "shipping_cents": 750,
+   "total_cents": 1800,
+   "status": "done"
+  },
+  {
+   "id": "APP-5049",
+   "placed": "2026-10-10",
+   "updated": "2026-10-11",
+   "customer": {
+    "name": "José Müller",
+    "email": "jose.muller5@example.com"
+   },
+   "item": {
+    "sku": "HK-2071",
+    "qty": 1,
+    "price_cents": 1795
+   },
+   "shipping_cents": 0,
+   "total_cents": 1795,
+   "status": "done"
+  },
+  {
+   "id": "APP-5149",
+   "placed": "2026-09-21",
+   "updated": "2026-09-22",
+   "customer": {
+    "name": "Omar Carter",
+    "email": "omar.carter8@example.com"
+   },
+   "item": {
+    "sku": "HK-2036",
+    "qty": 2,
+    "price_cents": 5599
+   },
+   "shipping_cents": 0,
+   "total_cents": 11198,
+   "status": "done"
+  },
+  {
+   "id": "APP-5068",
+   "placed": "2026-10-17",
+   "updated": "2026-10-18",
+   "customer": {
+    "name": "Anna Carter",
+    "email": "anna.carter24@example.com"
+   },
+   "item": {
+    "sku": "HK-2000",
+    "qty": 2,
+    "price_cents": 10995
+   },
+   "shipping_cents": 750,
+   "total_cents": 22740,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5004",
+   "placed": "2026-09-07",
+   "updated": "2026-09-08",
+   "customer": {
+    "name": "Priya Dubois",
+    "email": "priya.dubois57@example.com"
+   },
+   "item": {
+    "sku": "HK-2057",
+    "qty": 2,
+    "price_cents": 4400
+   },
+   "shipping_cents": 0,
+   "total_cents": 8800,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5010",
+   "placed": "2026-09-13",
+   "updated": "2026-09-14",
+   "customer": {
+    "name": "Omar Rossi",
+    "email": "omar.rossi63@example.com"
+   },
+   "item": {
+    "sku": "HK-2044",
+    "qty": 1,
+    "price_cents": 2700
+   },
+   "shipping_cents": 495,
+   "total_cents": 3195,
+   "status": "done"
+  },
+  {
+   "id": "APP-5144",
+   "placed": "2026-10-17",
+   "updated": "2026-10-18",
+   "customer": {
+    "name": "Zoë Khan",
+    "email": "zoe.khan3@example.com"
+   },
+   "item": {
+    "sku": "HK-2024",
+    "qty": 1,
+    "price_cents": 6500
+   },
+   "shipping_cents": 0,
+   "total_cents": 6500,
+   "status": "done"
+  },
+  {
+   "id": "APP-5112",
+   "placed": "2026-09-10",
+   "updated": "2026-09-11",
+   "customer": {
+    "name": "Emma Jensen",
+    "email": "emma.jensen68@example.com"
+   },
+   "item": {
+    "sku": "HK-2053",
+    "qty": 1,
+    "price_cents": 999
+   },
+   "shipping_cents": 0,
+   "total_cents": 999,
+   "status": "done"
+  },
+  {
+   "id": "APP-5025",
+   "placed": "2026-09-22",
+   "updated": "2026-09-23",
+   "customer": {
+    "name": "Björn Khan",
+    "email": "bjorn.khan78@example.com"
+   },
+   "item": {
+    "sku": "HK-2061",
+    "qty": 1,
+    "price_cents": 21100
+   },
+   "shipping_cents": 495,
+   "total_cents": 21595,
+   "status": "done"
+  },
+  {
+   "id": "APP-5099",
+   "placed": "2026-10-30",
+   "updated": "2026-10-31",
+   "customer": {
+    "name": "Lucía Nguyen",
+    "email": "lucia.nguyen55@example.com"
+   },
+   "item": {
+    "sku": "HK-2051",
+    "qty": 2,
+    "price_cents": 1850
+   },
+   "shipping_cents": 750,
+   "total_cents": 4450,
+   "status": "done"
+  },
+  {
+   "id": "APP-5155",
+   "placed": "2026-10-09",
+   "updated": "2026-10-10",
+   "customer": {
+    "name": "José Dubois",
+    "email": "jose.dubois14@example.com"
+   },
+   "item": {
+    "sku": "HK-2008",
+    "qty": 1,
+    "price_cents": 2399
+   },
+   "shipping_cents": 0,
+   "total_cents": 2399,
+   "status": "done"
+  },
+  {
+   "id": "APP-5136",
+   "placed": "2026-09-28",
+   "updated": "2026-09-29",
+   "customer": {
+    "name": "José Nguyen",
+    "email": "jose.nguyen92@example.com"
+   },
+   "item": {
+    "sku": "HK-2039",
+    "qty": 1,
+    "price_cents": 3495
+   },
+   "shipping_cents": 0,
+   "total_cents": 3495,
+   "status": "done"
+  },
+  {
+   "id": "APP-5158",
+   "placed": "2026-09-10",
+   "updated": "2026-09-11",
+   "customer": {
+    "name": "Noah Khan",
+    "email": "noah.khan17@example.com"
+   },
+   "item": {
+    "sku": "HK-2077",
+    "qty": 2,
+    "price_cents": 1000
+   },
+   "shipping_cents": 495,
+   "total_cents": 2495,
+   "status": "done"
+  },
+  {
+   "id": "APP-5052",
+   "placed": "2026-10-12",
+   "updated": "2026-10-13",
+   "customer": {
+    "name": "Felix Carter",
+    "email": "felix.carter8@example.com"
+   },
+   "item": {
+    "sku": "HK-2020",
+    "qty": 3,
+    "price_cents": 3199
+   },
+   "shipping_cents": 0,
+   "total_cents": 9597,
+   "status": "done"
+  },
+  {
+   "id": "APP-5114",
+   "placed": "2026-09-27",
+   "updated": "2026-09-28",
+   "customer": {
+    "name": "Anna Tanaka",
+    "email": "anna.tanaka70@example.com"
+   },
+   "item": {
+    "sku": "HK-2048",
+    "qty": 1,
+    "price_cents": 16895
+   },
+   "shipping_cents": 495,
+   "total_cents": 17390,
+   "status": "done"
+  },
+  {
+   "id": "APP-5103",
+   "placed": "2026-09-02",
+   "updated": "2026-09-03",
+   "customer": {
+    "name": "Chloé Müller",
+    "email": "chloe.muller59@example.com"
+   },
+   "item": {
+    "sku": "HK-2017",
+    "qty": 3,
+    "price_cents": 1595
+   },
+   "shipping_cents": 495,
+   "total_cents": 5280,
+   "status": "done"
+  },
+  {
+   "id": "APP-5157",
+   "placed": "2026-09-23",
+   "updated": "2026-09-24",
+   "customer": {
+    "name": "Lucía Ortiz",
+    "email": "lucia.ortiz16@example.com"
+   },
+   "item": {
+    "sku": "HK-2075",
+    "qty": 1,
+    "price_cents": 4000
+   },
+   "shipping_cents": 750,
+   "total_cents": 4750,
+   "status": "done"
+  },
+  {
+   "id": "APP-5071",
+   "placed": "2026-10-12",
+   "updated": "2026-10-13",
+   "customer": {
+    "name": "Kenji Rossi",
+    "email": "kenji.rossi27@example.com"
+   },
+   "item": {
+    "sku": "HK-2027",
+    "qty": 1,
+    "price_cents": 6495
+   },
+   "shipping_cents": 0,
+   "total_cents": 6495,
+   "status": "done"
+  },
+  {
+   "id": "APP-5156",
+   "placed": "2026-09-18",
+   "updated": "2026-09-19",
+   "customer": {
+    "name": "Emma Tanaka",
+    "email": "emma.tanaka15@example.com"
+   },
+   "item": {
+    "sku": "HK-2015",
+    "qty": 1,
+    "price_cents": 21999
+   },
+   "shipping_cents": 750,
+   "total_cents": 22749,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5088",
+   "placed": "2026-09-29",
+   "updated": "2026-09-30",
+   "customer": {
+    "name": "Noah Dubois",
+    "email": "noah.dubois44@example.com"
+   },
+   "item": {
+    "sku": "HK-2069",
+    "qty": 1,
+    "price_cents": 17650
+   },
+   "shipping_cents": 750,
+   "total_cents": 18400,
+   "status": "done"
+  },
+  {
+   "id": "APP-5151",
+   "placed": "2026-09-13",
+   "updated": "2026-09-14",
+   "customer": {
+    "name": "Olivia Rossi",
+    "email": "olivia.rossi10@example.com"
+   },
+   "item": {
+    "sku": "HK-2028",
+    "qty": 2,
+    "price_cents": 9895
+   },
+   "shipping_cents": 750,
+   "total_cents": 20540,
+   "status": "done"
+  },
+  {
+   "id": "APP-5077",
+   "placed": "2026-10-27",
+   "updated": "2026-10-28",
+   "customer": {
+    "name": "Omar Carter",
+    "email": "omar.carter33@example.com"
+   },
+   "item": {
+    "sku": "HK-2079",
+    "qty": 1,
+    "price_cents": 1950
+   },
+   "shipping_cents": 495,
+   "total_cents": 2445,
+   "status": "done"
+  },
+  {
+   "id": "APP-5150",
+   "placed": "2026-10-14",
+   "updated": "2026-10-15",
+   "customer": {
+    "name": "Marta Novak",
+    "email": "marta.novak9@example.com"
+   },
+   "item": {
+    "sku": "HK-2014",
+    "qty": 2,
+    "price_cents": 8600
+   },
+   "shipping_cents": 495,
+   "total_cents": 17695,
+   "status": "done"
+  },
+  {
+   "id": "APP-5107",
+   "placed": "2026-10-09",
+   "updated": "2026-10-19",
+   "customer": {
+    "name": "José Novak",
+    "email": "jose.novak63@example.com"
+   },
+   "item": {
+    "sku": "HK-2065",
+    "qty": 2,
+    "price_cents": 1295
+   },
+   "shipping_cents": 495,
+   "total_cents": 3085,
+   "status": "refunded"
+  },
+  {
+   "id": "APP-5075",
+   "placed": "2026-10-04",
+   "updated": "2026-10-05",
+   "customer": {
+    "name": "Felix Brown",
+    "email": "felix.brown31@example.com"
+   },
+   "item": {
+    "sku": "HK-2009",
+    "qty": 2,
+    "price_cents": 1650
+   },
+   "shipping_cents": 495,
+   "total_cents": 3795,
+   "status": "done"
+  },
+  {
+   "id": "APP-5133",
+   "placed": "2026-10-27",
+   "updated": "2026-10-28",
+   "customer": {
+    "name": "Kenji Nguyen",
+    "email": "kenji.nguyen89@example.com"
+   },
+   "item": {
+    "sku": "HK-2039",
+    "qty": 3,
+    "price_cents": 3495
+   },
+   "shipping_cents": 750,
+   "total_cents": 11235,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5014",
+   "placed": "2026-10-15",
+   "updated": "2026-10-16",
+   "customer": {
+    "name": "Noah Rossi",
+    "email": "noah.rossi67@example.com"
+   },
+   "item": {
+    "sku": "HK-2009",
+    "qty": 3,
+    "price_cents": 1650
+   },
+   "shipping_cents": 750,
+   "total_cents": 5700,
+   "status": "done"
+  },
+  {
+   "id": "APP-5038",
+   "placed": "2026-09-05",
+   "updated": "2026-09-06",
+   "customer": {
+    "name": "Björn Jensen",
+    "email": "bjorn.jensen91@example.com"
+   },
+   "item": {
+    "sku": "HK-2014",
+    "qty": 2,
+    "price_cents": 8600
+   },
+   "shipping_cents": 0,
+   "total_cents": 17200,
+   "status": "done"
+  },
+  {
+   "id": "APP-5009",
+   "placed": "2026-10-14",
+   "updated": "2026-10-15",
+   "customer": {
+    "name": "Liam Khan",
+    "email": "liam.khan62@example.com"
+   },
+   "item": {
+    "sku": "HK-2001",
+    "qty": 2,
+    "price_cents": 12099
+   },
+   "shipping_cents": 0,
+   "total_cents": 24198,
+   "status": "done"
+  },
+  {
+   "id": "APP-5100",
+   "placed": "2026-10-12",
+   "updated": "2026-10-13",
+   "customer": {
+    "name": "Omar Khan",
+    "email": "omar.khan56@example.com"
+   },
+   "item": {
+    "sku": "HK-2019",
+    "qty": 1,
+    "price_cents": 2295
+   },
+   "shipping_cents": 495,
+   "total_cents": 2790,
+   "status": "done"
+  },
+  {
+   "id": "APP-5015",
+   "placed": "2026-10-20",
+   "updated": "2026-10-21",
+   "customer": {
+    "name": "Lucía Müller",
+    "email": "lucia.muller68@example.com"
+   },
+   "item": {
+    "sku": "HK-2032",
+    "qty": 1,
+    "price_cents": 2950
+   },
+   "shipping_cents": 495,
+   "total_cents": 3445,
+   "status": "done"
+  },
+  {
+   "id": "APP-5111",
+   "placed": "2026-10-22",
+   "updated": "2026-10-23",
+   "customer": {
+    "name": "Noah Rossi",
+    "email": "noah.rossi67@example.com"
+   },
+   "item": {
+    "sku": "HK-2053",
+    "qty": 5,
+    "price_cents": 999
+   },
+   "shipping_cents": 0,
+   "total_cents": 4995,
+   "status": "done"
+  },
+  {
+   "id": "APP-5042",
+   "placed": "2026-09-29",
+   "updated": "2026-09-30",
+   "customer": {
+    "name": "Omar Dubois",
+    "email": "omar.dubois95@example.com"
+   },
+   "item": {
+    "sku": "HK-2053",
+    "qty": 1,
+    "price_cents": 999
+   },
+   "shipping_cents": 0,
+   "total_cents": 999,
+   "status": "done"
+  },
+  {
+   "id": "APP-5102",
+   "placed": "2026-10-28",
+   "updated": "2026-10-29",
+   "customer": {
+    "name": "Omar Müller",
+    "email": "omar.muller58@example.com"
+   },
+   "item": {
+    "sku": "HK-2056",
+    "qty": 1,
+    "price_cents": 1895
+   },
+   "shipping_cents": 750,
+   "total_cents": 2645,
+   "status": "done"
+  },
+  {
+   "id": "APP-5080",
+   "placed": "2026-10-12",
+   "updated": "2026-10-13",
+   "customer": {
+    "name": "José Khan",
+    "email": "jose.khan36@example.com"
+   },
+   "item": {
+    "sku": "HK-2017",
+    "qty": 1,
+    "price_cents": 1595
+   },
+   "shipping_cents": 0,
+   "total_cents": 1595,
+   "status": "done"
+  },
+  {
+   "id": "APP-5086",
+   "placed": "2026-09-08",
+   "updated": "2026-09-09",
+   "customer": {
+    "name": "Liam Nguyen",
+    "email": "liam.nguyen42@example.com"
+   },
+   "item": {
+    "sku": "HK-2036",
+    "qty": 1,
+    "price_cents": 5599
+   },
+   "shipping_cents": 495,
+   "total_cents": 6094,
+   "status": "done"
+  },
+  {
+   "id": "APP-5021",
+   "placed": "2026-10-30",
+   "updated": "2026-10-31",
+   "customer": {
+    "name": "Zoë Ortiz",
+    "email": "zoe.ortiz74@example.com"
+   },
+   "item": {
+    "sku": "HK-2002",
+    "qty": 2,
+    "price_cents": 11899
+   },
+   "shipping_cents": 0,
+   "total_cents": 24798,
+   "status": "done"
+  },
+  {
+   "id": "APP-5017",
+   "placed": "2026-10-10",
+   "updated": "2026-10-11",
+   "customer": {
+    "name": "Liam Novak",
+    "email": "liam.novak70@example.com"
+   },
+   "item": {
+    "sku": "HK-2022",
+    "qty": 2,
+    "price_cents": 10895
+   },
+   "shipping_cents": 0,
+   "total_cents": 21790,
+   "status": "done"
+  },
+  {
+   "id": "APP-5092",
+   "placed": "2026-09-15",
+   "updated": "2026-09-16",
+   "customer": {
+    "name": "Marta Nguyen",
+    "email": "marta.nguyen48@example.com"
+   },
+   "item": {
+    "sku": "HK-2016",
+    "qty": 5,
+    "price_cents": 1350
+   },
+   "shipping_cents": 495,
+   "total_cents": 7245,
+   "status": "done"
+  },
+  {
+   "id": "APP-5002",
+   "placed": "2026-09-25",
+   "updated": "2026-09-26",
+   "customer": {
+    "name": "Lucía Khan",
+    "email": "lucia.khan55@example.com"
+   },
+   "item": {
+    "sku": "HK-2060",
+    "qty": 3,
+    "price_cents": 5450
+   },
+   "shipping_cents": 0,
+   "total_cents": 16350,
+   "status": "done"
+  },
+  {
+   "id": "APP-5037",
+   "placed": "2026-10-23",
+   "updated": "2026-10-24",
+   "customer": {
+    "name": "Zoë Jensen",
+    "email": "zoe.jensen90@example.com"
+   },
+   "item": {
+    "sku": "HK-2058",
+    "qty": 2,
+    "price_cents": 6500
+   },
+   "shipping_cents": 0,
+   "total_cents": 13000,
+   "status": "done"
+  },
+  {
+   "id": "APP-5113",
+   "placed": "2026-09-05",
+   "updated": "2026-09-06",
+   "customer": {
+    "name": "Emma Khan",
+    "email": "emma.khan69@example.com"
+   },
+   "item": {
+    "sku": "HK-2038",
+    "qty": 2,
+    "price_cents": 5050
+   },
+   "shipping_cents": 495,
+   "total_cents": 10595,
+   "status": "cancelled"
+  },
+  {
+   "id": "APP-5007",
+   "placed": "2026-10-14",
+   "updated": "2026-10-15",
+   "customer": {
+    "name": "José Khan",
+    "email": "jose.khan60@example.com"
+   },
+   "item": {
+    "sku": "HK-2075",
+    "qty": 5,
+    "price_cents": 4000
+   },
+   "shipping_cents": 495,
+   "total_cents": 20495,
+   "status": "done"
+  },
+  {
+   "id": "APP-5092",
+   "placed": "2026-09-15",
+   "updated": "2026-09-16",
+   "customer": {
+    "name": "Marta Nguyen",
+    "email": "marta.nguyen48@example.com"
+   },
+   "item": {
+    "sku": "HK-2016",
+    "qty": 5,
+    "price_cents": 1350
+   },
+   "shipping_cents": 495,
+   "total_cents": 7245,
+   "status": "done"
+  },
+  {
+   "id": "APP-5132",
+   "placed": "2026-10-01",
+   "updated": "2026-10-02",
+   "customer": {
+    "name": "Emma Nguyen",
+    "email": "emma.nguyen88@example.com"
+   },
+   "item": {
+    "sku": "HK-2009",
+    "qty": 1,
+    "price_cents": 1650
+   },
+   "shipping_cents": 0,
+   "total_cents": 1650,
+   "status": "done"
+  },
+  {
+   "id": "APP-5117",
+   "placed": "2026-09-15",
+   "updated": "2026-09-16",
+   "customer": {
+    "name": "Noah Khan",
+    "email": "noah.khan73@example.com"
+   },
+   "item": {
+    "sku": "HK-2074",
+    "qty": 1,
+    "price_cents": 23850
+   },
+   "shipping_cents": 750,
+   "total_cents": 24600,
+   "status": "done"
+  },
+  {
+   "id": "APP-5104",
+   "placed": "2026-09-06",
+   "updated": "2026-09-07",
+   "customer": {
+    "name": "José Novak",
+    "email": "jose.novak60@example.com"
+   },
+   "item": {
+    "sku": "HK-2079",
+    "qty": 5,
+    "price_cents": 1950
+   },
+   "shipping_cents": 495,
+   "total_cents": 10245,
+   "status": "done"
+  },
+  {
+   "id": "APP-5105",
+   "placed": "2026-10-21",
+   "updated": "2026-10-22",
+   "customer": {
+    "name": "Priya Silva",
+    "email": "priya.silva61@example.com"
+   },
+   "item": {
+    "sku": "HK-2007",
+    "qty": 2,
+    "price_cents": 3599
+   },
+   "shipping_cents": 0,
+   "total_cents": 7198,
+   "status": "done"
+  },
+  {
+   "id": "APP-5109",
+   "placed": "2026-09-19",
+   "updated": "2026-09-20",
+   "customer": {
+    "name": "Olivia Dubois",
+    "email": "olivia.dubois65@example.com"
+   },
+   "item": {
+    "sku": "HK-2054",
+    "qty": 1,
+    "price_cents": 2100
+   },
+   "shipping_cents": 0,
+   "total_cents": 2100,
+   "status": "done"
+  },
+  {
+   "id": "APP-5035",
+   "placed": "2026-09-16",
+   "updated": "2026-09-17",
+   "customer": {
+    "name": "Anna Novak",
+    "email": "anna.novak88@example.com"
+   },
+   "item": {
+    "sku": "HK-2062",
+    "qty": 3,
+    "price_cents": 2799
+   },
+   "shipping_cents": 0,
+   "total_cents": 8397,
+   "status": "done"
+  }
+ ]
+}
